@@ -1,0 +1,32 @@
+# 构建产物
+build/
+app/build/
+
+# Gradle
+.gradle/
+.kotlin/
+
+# 本机配置（SDK 路径等，每人不同）
+local.properties
+
+# ⚠ 签名密钥与密码 —— 绝不能进仓库
+*.jks
+*.keystore
+keystore.properties
+签名信息.txt
+
+# 编辑器/手工备份残留，绝不进仓
+*.bak
+*.bak-*
+.bak*/
+
+# 逆向与发版笔记（本地维护，不公开）
+docs/
+work/
+ncm-re/
+
+# 原生库、私有资源与运行残留
+*.so
+*.der
+*.dat
+local.properties
